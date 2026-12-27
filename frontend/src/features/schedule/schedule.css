@@ -1,0 +1,25 @@
+.schedule-form { display: grid; gap: 18px; }
+.schedule-days { display: grid; margin: 0; padding: 0; list-style: none; }
+.schedule-day {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  min-height: 84px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+.schedule-day:first-child { border-top: 0; }
+.schedule-toggle { display: flex; align-items: center; gap: 12px; min-height: 44px; font-weight: 600; cursor: pointer; }
+.schedule-toggle input { width: 20px; height: 20px; flex: none; margin: 0; accent-color: var(--teal-600); cursor: pointer; }
+.schedule-times { display: grid; grid-template-columns: repeat(2, minmax(0, 200px)); align-items: start; gap: 16px; }
+.schedule-off { color: var(--text-muted); }
+.schedule-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
+.schedule-text { overflow-wrap: anywhere; }
+.schedule-filter { flex: none; width: 140px; }
+
+@media (max-width: 640px) {
+  .schedule-day { grid-template-columns: minmax(0, 1fr); gap: 6px; min-height: 0; }
+  .schedule-times { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .schedule-actions .btn { flex: 1; }
+}
