@@ -1,0 +1,15 @@
+.records-muted { color: var(--text-muted); font-size: 0.875rem; }
+
+/* Prescriptions */
+.records-search { max-width: 460px; margin-bottom: 20px; }
+.records-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(380px, 100%), 1fr)); gap: 18px; }
+.records-heading { margin: 16px 0 8px; font-size: 0.875rem; }
+.records-medicines { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.records-medicines li { display: flex; gap: 10px; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--teal-50); }
+.records-medicines svg { flex: none; margin-top: 3px; color: var(--teal-600); }
+.records-notes { white-space: pre-line; }
+
+/* Pay window */
+.records-pay { display: grid; gap: 18px; }
+.records-demo { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: var(--radius-sm); background: var(--info-bg); color: var(--info); font-size: 0.875rem; }
+.records-demo svg { flex: none; }
