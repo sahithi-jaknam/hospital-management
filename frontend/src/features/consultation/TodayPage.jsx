@@ -1,6 +1,15 @@
 import { CalendarDays } from 'lucide-react'
-import { ComingSoon } from '../../components'
+import AppointmentList from './AppointmentList.jsx'
 
 export default function TodayPage() {
-  return <ComingSoon title="Today's appointments" icon={CalendarDays} message="See today's patients and write prescriptions." />
+  return (
+    <AppointmentList
+      title="Today's appointments"
+      subtitle="See today's patients and write prescriptions."
+      path="/doctor/appointments/today"
+      emptyIcon={CalendarDays}
+      emptyTitle="No appointments today"
+      emptyMessage="Patients who book you for today will show up here."
+    />
+  )
 }
