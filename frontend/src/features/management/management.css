@@ -1,0 +1,17 @@
+.management-stack { display: grid; gap: 18px; }
+.management-stack .grid-stats { margin-bottom: 0; }
+.management-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin-bottom: 18px; }
+.management-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 18px; }
+.management-form { display: grid; gap: 16px; }
+.management-text { min-width: 0; }
+.management-text small { display: block; color: var(--text-muted); font-size: 0.8125rem; }
+.management-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.management-note { margin-top: 12px; padding: 11px 14px; border-radius: var(--radius-sm); background: var(--warning-bg); color: var(--warning); font-size: 0.875rem; font-weight: 500; }
+
+/* Only break long words, such as emails, where the table would not fit otherwise */
+@media (max-width: 1200px) {
+  .management-text { overflow-wrap: anywhere; }
+}
+@media (max-width: 640px) {
+  .management-actions { justify-content: flex-end; }
+}
