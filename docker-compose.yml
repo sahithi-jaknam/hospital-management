@@ -1,0 +1,18 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8080:8080"
+    environment:
+      # Optional, 32+ characters. A random key is used when empty.
+      APP_JWT_SECRET: ${APP_JWT_SECRET:-}
+      APP_CORS_ALLOWED_ORIGINS: http://localhost:5173
+      # Decides what "today" means for appointments
+      TZ: ${TZ:-Asia/Kolkata}
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend

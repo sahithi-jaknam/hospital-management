@@ -1,0 +1,45 @@
+:root {
+  /* Brand */
+  --teal-50: #effaf8;
+  --teal-100: #d3f1ec;
+  --teal-500: #0d9488;
+  --teal-600: #0f766e;
+  --teal-700: #115e59;
+  --navy-700: #1d3f6e;
+  --navy-800: #13315c;
+  --navy-900: #0b2545;
+
+  /* Surfaces and text */
+  --bg: #f3f7f9;
+  --surface: #ffffff;
+  --border: #e0e8ee;
+  --border-strong: #8496a8;
+  --text: #14263d;
+  --text-muted: #5a6b80;
+
+  /* Status: text on its soft background */
+  --success: #166534;
+  --success-bg: #e4f6ea;
+  --warning: #8a4b08;
+  --warning-bg: #fdf1dc;
+  --danger: #b42332;
+  --danger-bg: #fdeaec;
+  --info: #1d4f9c;
+  --info-bg: #e7f0fc;
+  --violet: #5b3fb5;
+  --violet-bg: #f0ecfc;
+
+  /* Charts, used in this order */
+  --chart-1: #0d9488;
+  --chart-2: #2f6fde;
+  --chart-3: #d97706;
+  --chart-4: #7c5cd6;
+  --chart-5: #d6456b;
+
+  --radius-sm: 10px;
+  --radius: 16px;
+  --shadow-sm: 0 1px 2px rgb(11 37 69 / 4%), 0 4px 16px rgb(11 37 69 / 5%);
+  --shadow-md: 0 2px 4px rgb(11 37 69 / 5%), 0 12px 28px rgb(11 37 69 / 10%);
+  --transition: 180ms ease;
+  --sidebar-width: 252px;
+}
