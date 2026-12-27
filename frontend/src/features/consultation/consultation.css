@@ -1,0 +1,18 @@
+.consultation-filters { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 16px; margin-bottom: 18px; }
+.consultation-count { margin-bottom: 10px; color: var(--text-muted); font-size: 0.875rem; }
+.consultation-text { min-width: 0; overflow-wrap: anywhere; }
+.consultation-muted { color: var(--text-muted); font-size: 0.875rem; overflow-wrap: anywhere; }
+.consultation-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.consultation-form { display: grid; gap: 18px; }
+.consultation-visits { display: grid; margin: 0; padding: 0; list-style: none; }
+.consultation-visit { padding: 16px 0; border-bottom: 1px solid var(--border); }
+.consultation-visit:last-child { padding-bottom: 0; border-bottom: 0; }
+.consultation-details { display: grid; gap: 8px; margin: 10px 0 0; }
+.consultation-details dt { color: var(--text-muted); font-size: 0.8125rem; font-weight: 600; }
+/* pre-line: medicines are stored one per line */
+.consultation-details dd { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+
+@media (max-width: 640px) {
+  .consultation-filters { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .consultation-actions { justify-content: flex-end; }
+}
